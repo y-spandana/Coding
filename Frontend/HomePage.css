@@ -47,6 +47,20 @@ p {
     color: #cced00;
 }
 
+.card:hover {
+  transform: scale(1.02);
+  transition: 0.3s ease;
+}
+.link-card-p:hover {
+  color: #fff200;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .heading-p { font-size: 28px; }
+  .title-p { font-size: 20px; }
+}
+
 .bg {
     background-color: #19232d;
 }
