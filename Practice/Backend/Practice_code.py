@@ -14,3 +14,5 @@ for item in range(year_1, year_2 + 1):
     weekday = datetime.strftime(date_format, "%A")
     if weekday == "Monday":
         count += 1
+
+print(count)
