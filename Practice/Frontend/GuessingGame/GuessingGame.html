@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel = "stylesheet" href = "https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/css/bootstrap.min.css"/>
+        <link rel = "stylesheet" href = "GuessingGame.css"/>        
+    </head>
+    <body>
+        <section>
+            <div class = "container-fluid">
+                <div class = "row">
+                    <div class = "col-12">
+                        <div class = "bg-top text-center d-flex flex-column justify-content-center">
+                            <h1>Guessing Game</h1>
+                            <p>Find out the right number between 1 to 100</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class = "container-fluid">
+                <div class = "row">
+                    <div class = "col-12">
+                        <div class = "bg-bottom text-center d-flex flex-column justify-content-center">
+                            <h1>Guess the Number</h1>
+                            <div>
+                                <input type = "number" id = "inputBox" />
+                            </div>
+                            <div>
+                                <button class = "btn-info" onclick = "check()">Check</button>
+                            </div>
+                            <p id = "result"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script src = "GuessingGame.js"></script>
+    </body>
+</html>

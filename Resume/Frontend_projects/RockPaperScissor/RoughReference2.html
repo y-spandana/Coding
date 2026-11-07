@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel = "stylesheet" href = "https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/css/bootstrap.min.css"/>
+        <link rel = "stylesheet" href = "RockPaperScissor.css" />
+    </head>
+    <body>
+        <div class = "container-fluid">
+            <div class = "row">
+                <div class = "col-12 text-center m-3 p-3">
+                    <h1 class = "color-style">Rock Paper Scissors</h1>
+                </div>
+                <div class = "bg d-flex flex-row justify-content-center">
+                    <div class = "bg-corner">
+                        <div class = "text-center">
+                                <h1>Player 1</h1>
+                        </div>
+                        <div class = "text-center d-flex flex-row justify-content-center">
+                            <div class = "text-center d-flex flex-column justify-content-center">
+                                <div class = "m-3">
+                                    <h3>Rock</h3>
+                                    <img src = "Rock.jpg" class = "img-styling" />
+                                </div>
+                                <div class = "m-3">
+                                    <h3>Paper</h3>
+                                    <img src = "Paper.jpg" class = "img-styling" />
+                                </div>
+                                <div class = "m-3">
+                                    <h3>Scissor</h3>
+                                    <img src = "Scissor.jpg" class = "img-styling" />
+                                </div>
+                            </div>
+                            <div class = "d-flex flex-column justify-content-center m-3">
+                                <h2 id = "displayComputer"></h2>
+                                <h3 id = "computerChoice"></h3>
+                                <img id = "computerImage" class = "img-styling" />
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class = "bg-middle text-center d-flex flex-column justify-content-center p-5">
+                            <h1>Enter Your Choice</h1>
+                            <h3>or</h3>
+                            <h1>Click On Your Choice</h1>
+                            <div>
+                                <input type = "text" id = "inputBox" />
+                            </div>
+                            <div>
+                                <button class = "btn-info" onclick = "check()">Check</button>
+                            </div>
+                            <p id = "result"></p>
+                        </div>
+                    </div>
+                    <div class = "bg-corner">
+                        <div class = "text-center">
+                                <h1>Player 2</h1>
+                        </div>
+                        <div class = "text-center d-flex flex-row justify-content-center">
+                            <div class = "d-flex flex-column justify-content-center m-3">
+                                <h2 id = "displayUser"></h2>
+                                <h3 id = "userChoice"></h3>
+                                <img id = "userImage" class = "img-styling" />
+                            </div>
+                            <div class = "text-center d-flex flex-column justify-content-center">
+                                <div class = "m-3">
+                                    <h3>Rock</h3>
+                                    <img src = "Rock.jpg" class = "img-styling" onclick = "check('Rock')" />
+                                </div>
+                                <div class = "m-3">
+                                    <h3>Paper</h3>
+                                    <img src = "Paper.jpg" class = "img-styling" onclick = "check('Paper')" />
+                                </div>
+                                <div class = "m-3">
+                                    <h3>Scissor</h3>
+                                    <img src = "Scissor.jpg" class = "img-styling" onclick = "check('Scissor')" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="RockPaperScissor.js"></script>
+    </body>
+</html>
