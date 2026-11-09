@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top left, rgba(168, 85, 247, 0.3), transparent 30%),
+        radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.3), transparent 30%),
+        linear-gradient(135deg, #140028, #2d0b59, #4338ca, #1d4ed8);
+    background-attachment: fixed;
+}
+
+
+.bg{
+    background-color: rgb(202, 213, 181);
+    background-image: url("../RockPaperScissorImages/RockPaperScissorBackground.webp");
+    background-size: 100% 100%;
+    height: 100vh;
+}
+
+.bg-corner{
+    color: #06739e;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    height: 50vh;
+}
+
+.bg-middle{
+/*    background-image: url("RockPaperScissorImages/RockPaperScissorResult.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;*/
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    height: 50vh;
+}
+
+#inputBox{
+    background-color: white;
+    color: grey;
+}
+
+#result{
+    color: gold;
+    font-size: 36px;
+    margin: 20px;
+}
+
+.color-style{
+    color: #b7c46b;
+}
+
+button{
+    margin-top: 20px;
+}
+
+.img-styling{
+    height: 60px;
+    width: 60px;
+    background-color: none;
+    border: solid;
+    border-color: beige;
+    border-radius: 12px;
+}
+
+#computerImage, #userImage {
+    display: none;
+}

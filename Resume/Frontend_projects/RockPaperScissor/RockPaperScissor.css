@@ -4,14 +4,13 @@ body {
     min-height: 100vh;
     background: linear-gradient(
         135deg,
-        #9b9b03 0%,
-        #b1c56f 40%,
-        #dcef4c 75%,
-        #b9b55d 100%
+        #8f885b 0%,
+        #dbe6d7 40%,
+        #dbe6d7 60%,
+        #8f885b 100%
     );
     background-attachment: fixed;
 }
-
 
 .bg-middle {
     background: rgba(255, 255, 255, 0.08);
@@ -20,26 +19,6 @@ body {
     box-shadow: 0 0 30px rgba(154, 158, 142, 0.4);
     border-radius: 20px;
 }
-
-/*
-body {
-    min-height: 100vh;
-    background:
-        radial-gradient(circle at top left, rgba(168, 85, 247, 0.3), transparent 30%),
-        radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.3), transparent 30%),
-        linear-gradient(135deg, #140028, #2d0b59, #4338ca, #1d4ed8);
-    background-attachment: fixed;
-}
-*/
-
-/*
-.bg{
-    background-color: rgb(202, 213, 181);
-    background-image: url("RockPaperScissorImages/RockPaperScissorBackground.webp");
-    background-size: 100% 100%;
-    height: 100vh;
-}
-*/
 
 .bg-corner{
     color: #06739e;
@@ -64,7 +43,7 @@ body {
 #result{
     color: gold;
     font-size: 36px;
-    margin: 20px;
+    margin-bottom: 15px;
 }
 
 .color-style{
@@ -72,7 +51,12 @@ body {
 }
 
 button{
-    margin-top: 20px;
+    margin: 10px;
+}
+
+button:focus{
+    border: none;
+    outline: none;
 }
 
 .img-styling{
@@ -86,4 +70,9 @@ button{
 
 #computerImage, #userImage {
     display: none;
+}
+
+.score{
+    font-size: 50px;
+    color: rgb(25, 131, 116);
 }

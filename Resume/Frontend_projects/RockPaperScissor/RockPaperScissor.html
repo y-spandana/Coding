@@ -12,7 +12,7 @@
                             <h1>Player 1</h1>
                     </div>
                     <div class = "text-center d-flex flex-row justify-content-center">
-                        <div id = "displayComputer computerChoice computerImage" class = "text-center d-flex flex-column justify-content-center">
+                        <div id = "displayComputer" class = "text-center d-flex flex-column justify-content-center">
                             <div class = "m-3">
                                 <h3 class = "color-style">Rock</h3>
                                 <img src = "RockPaperScissorImages/Rock.jpg" class = "img-styling" />
@@ -33,16 +33,22 @@
                             <h1 class = "color-style">Rock Paper Scissors</h1>
                         </div>
                         <div id = "increasePadding" class = "bg-middle text-center d-flex flex-column justify-content-center">
-                            <h1>Enter Your Choice</h1>
-                            <h1 class = "color-style">or</h1>
                             <h1>Click On Your Choice</h1>
-                            <div>
-                                <input type = "text" id = "inputBox" />
-                            </div>
-                            <div>
-                                <button class = "btn-info" onclick = "check()">Check</button>
+                            <div class = "d-flex flex-row justify-content-between m-3">
+                                <div>
+                                    <h3 class = "color-style">Player-1 Score:</h3>
+                                    <p id = "computerScore" class = "score">0</p>
+                                </div>
+                                <div>
+                                    <h3 class = "color-style">Player-2 Score:</h3>
+                                    <p id = "userScore" class = "score">0</p>
+                                </div>
                             </div>
                             <p id = "result"></p>
+                            <div class = "d-flex flex-row justify-content-center">
+                                <button id="playAgainBtn" class = "btn-info" onclick="playAgain()" style="display:none;">Play Again</button>
+                                <button id="reset" class = "btn-warning" onclick="reset()" style="display:none;">Reset</button>
+                            </div>
                         </div>
                 </div>
                 <div class = "bg-corner col-4">
@@ -50,18 +56,18 @@
                                 <h1>Player 2</h1>
                         </div>
                         <div class = "text-center d-flex flex-row justify-content-center">
-                            <div id = "displayUser userChoice userImage" class = "text-center d-flex flex-column justify-content-center">
+                            <div id = "displayUser" class = "text-center d-flex flex-column justify-content-center">
                                 <div class = "m-3">
                                     <h3 class = "color-style">Rock</h3>
-                                    <img src = "RockPaperScissorImages/Rock.jpg" class = "img-styling" onclick = "check('Rock')" />
+                                    <img src = "RockPaperScissorImages/Rock.jpg" class = "img-styling" onclick = "playGame('Rock')" />
                                 </div>
                                 <div class = "m-3">
                                     <h3 class = "color-style">Paper</h3>
-                                    <img src = "RockPaperScissorImages/Paper.jpg" class = "img-styling" onclick = "check('Paper')" />
+                                    <img src = "RockPaperScissorImages/Paper.jpg" class = "img-styling" onclick = "playGame('Paper')" />
                                 </div>
                                 <div class = "m-3">
                                     <h3 class = "color-style">Scissor</h3>
-                                    <img src = "RockPaperScissorImages/Scissor.jpg" class = "img-styling" onclick = "check('Scissor')" />
+                                    <img src = "RockPaperScissorImages/Scissor.jpg" class = "img-styling" onclick = "playGame('Scissor')" />
                                 </div>
                             </div>
                         </div>

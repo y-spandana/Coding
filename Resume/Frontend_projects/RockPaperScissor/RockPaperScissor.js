@@ -2,78 +2,106 @@ let response = document.getElementById("result");
 
 let inputBox = document.getElementById("inputBox");
 
-inputBox.addEventListener("keydown", function(event) {
-    if (event.key === "Enter") {
-        check();
-    }
-});
-
 let choices = ["Rock", "Paper", "Scissor"]
 
-function check(choice){
-    let userChoice = choice || inputBox.value;
+function playGame(Choice) {
+
+    let userChoice = Choice;
 
     let randomIndex = Math.floor(Math.random() * 3);
 
     let computerChoice = choices[randomIndex];
 
-    document.getElementById("increasePadding").style.paddingTop = "30px";
+    let userScore = document.getElementById("userScore");
+    let computerScore = document.getElementById("computerScore");
+    
+    document.getElementById("displayComputer").innerHTML = `
+        <h3 class="color-style">${computerChoice}</h3>
+        <img src="RockPaperScissorImages/${computerChoice}.jpg"
+            class="img-styling">
+    `;
 
-    document.getElementById("displayComputer").textContent = "Computer";
-    document.getElementById("computerChoice").textContent = computerChoice;
-    document.getElementById("userImage").style.display = "block";
+    document.getElementById("displayUser").innerHTML = `
+        <h3 class="color-style">${userChoice}</h3>
+        <img src="RockPaperScissorImages/${userChoice}.jpg"
+            class="img-styling">
+    `;
 
-    document.getElementById("displayUser").textContent = "User";
-    document.getElementById("userChoice").textContent = userChoice;
-    document.getElementById("computerImage").style.display = "block";
+    document.getElementById("displayComputer").style.marginTop = "150px";
+    document.getElementById("displayUser").style.marginTop = "150px";
 
-    if (userChoice.trim().toLowerCase() == "rock"){
-        document.getElementById("userImage").src = "Rock.jpg";
+    if (userChoice == "Rock"){
         if (computerChoice == "Rock"){
             response.textContent = "It's a Draw";
-            document.getElementById("computerImage").src = "Rock.jpg";
-
         }
         else if (computerChoice == "Paper"){
             response.textContent = "You Lose";
-            document.getElementById("computerImage").src = "Paper.jpg";
+            computerScore.textContent = Number(computerScore.textContent) + 1;
         }
         else{
             response.textContent = "You Won";
-            document.getElementById("computerImage").src = "Scissor.jpg";
+            userScore.textContent = Number(userScore.textContent) + 1;
         }
     }
-    else if (userChoice.trim().toLowerCase() == "paper"){
-        document.getElementById("userImage").src = "Paper.jpg";
+    else if (userChoice == "Paper"){
         if (computerChoice == "Rock"){
             response.textContent = "You Won";
-            document.getElementById("computerImage").src = "Rock.jpg";
+            userScore.textContent = Number(userScore.textContent) + 1;
         }
         else if (computerChoice == "Paper"){
             response.textContent = "It's a Draw";
-            document.getElementById("computerImage").src = "Paper.jpg";
         }
         else{
             response.textContent = "You Lose";
-            document.getElementById("computerImage").src = "Scissor.jpg";
+            computerScore.textContent = Number(computerScore.textContent) + 1;
         }
     }
-    else if (userChoice.trim().toLowerCase() == "scissor"){
-        document.getElementById("userImage").src = "Scissor.jpg";
+    else if (userChoice == "Scissor"){
         if (computerChoice == "Rock"){
             response.textContent = "You Lose";
-            document.getElementById("computerImage").src = "Rock.jpg";
+            computerScore.textContent = Number(computerScore.textContent) + 1;
         }
         else if (computerChoice == "Paper"){
             response.textContent = "You Won";
-            document.getElementById("computerImage").src = "Paper.jpg";
+            userScore.textContent = Number(userScore.textContent) + 1;
         }
         else{
             response.textContent = "It's a Draw";
-            document.getElementById("computerImage").src = "Scissor.jpg";
         }
     }
-    else {
-        response.textContent = "Wrong Input";
-    }
+
+    document.getElementById("playAgainBtn").style.display = "block";
+    document.getElementById("reset").style.display = "block";
+}
+
+const originalComputerHTML = document.getElementById("displayComputer").innerHTML;
+const originalUserHTML = document.getElementById("displayUser").innerHTML;
+
+function playAgain() {
+
+    document.getElementById("displayComputer").innerHTML = originalComputerHTML;
+    document.getElementById("displayUser").innerHTML = originalUserHTML;
+
+    document.getElementById("displayComputer").style.marginTop = "0px";
+    document.getElementById("displayUser").style.marginTop = "0px";
+
+    document.getElementById("result").textContent = "";
+    document.getElementById("playAgainBtn").style.display = "none";
+    document.getElementById("reset").style.display = "none";
+}
+
+function reset() {
+
+    document.getElementById("displayComputer").innerHTML = originalComputerHTML;
+    document.getElementById("displayUser").innerHTML = originalUserHTML;
+
+    document.getElementById("displayComputer").style.marginTop = "0px";
+    document.getElementById("displayUser").style.marginTop = "0px";
+
+    document.getElementById("computerScore").textContent = "0";
+    document.getElementById("userScore").textContent = "0";
+
+    document.getElementById("result").textContent = "";
+    document.getElementById("playAgainBtn").style.display = "none";
+    document.getElementById("reset").style.display = "none";
 }
