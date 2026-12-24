@@ -1,7 +1,5 @@
 let response = document.getElementById("result");
 
-let inputBox = document.getElementById("inputBox");
-
 let choices = ["Rock", "Paper", "Scissor"]
 
 function playGame(Choice) {
@@ -29,6 +27,8 @@ function playGame(Choice) {
 
     document.getElementById("displayComputer").style.marginTop = "150px";
     document.getElementById("displayUser").style.marginTop = "150px";
+    document.getElementById("displayComputer").style.paddingLeft = "200px";
+    document.getElementById("displayUser").style.paddingLeft = "200px";
 
     if (userChoice == "Rock"){
         if (computerChoice == "Rock"){
@@ -85,6 +85,9 @@ function playAgain() {
     document.getElementById("displayComputer").style.marginTop = "0px";
     document.getElementById("displayUser").style.marginTop = "0px";
 
+    document.getElementById("img").style.paddingLeft = "0px";
+    document.getElementById("img").style.paddingLeft = "0px";
+
     document.getElementById("result").textContent = "";
     document.getElementById("playAgainBtn").style.display = "none";
     document.getElementById("reset").style.display = "none";
@@ -97,6 +100,8 @@ function reset() {
 
     document.getElementById("displayComputer").style.marginTop = "0px";
     document.getElementById("displayUser").style.marginTop = "0px";
+    document.getElementById("displayComputer").style.paddingLeft = "0px";
+    document.getElementById("displayUser").style.paddingLeft = "0px";
 
     document.getElementById("computerScore").textContent = "0";
     document.getElementById("userScore").textContent = "0";

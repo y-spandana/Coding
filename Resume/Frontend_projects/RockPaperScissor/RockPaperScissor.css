@@ -12,27 +12,21 @@ body {
     background-attachment: fixed;
 }
 
-.bg-middle {
+.bg-corner{
+    color: #06739e;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    min-height: 60vh;
+}
+
+.bg-middle{
     background: rgba(255, 255, 255, 0.08);
     backdrop-filter: blur(12px);
     border: 1px solid rgba(255, 255, 255, 0.15);
     box-shadow: 0 0 30px rgba(154, 158, 142, 0.4);
     border-radius: 20px;
-}
-
-.bg-corner{
-    color: #06739e;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    height: 50vh;
-}
-
-.bg-middle{
-/*    background-image: url("RockPaperScissorImages/RockPaperScissorResult.jpg");
-    background-size: 100% 100%;
-    background-repeat: no-repeat;*/
     color: white;
     font-family: 'Times New Roman', Times, serif;
-    height: 50vh;
+    min-height: 60vh;
 }
 
 #inputBox{
@@ -47,7 +41,7 @@ body {
 }
 
 .color-style{
-    color: #b7c46b;
+    color: #5c6a08;
 }
 
 button{
